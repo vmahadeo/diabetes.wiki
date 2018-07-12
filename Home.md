@@ -5,3 +5,13 @@ Welcome to the diabetes project wiki!
 The goal of this project is to predict the readmission status of diabetes patients using machine learning algorithms.  Our data comes from the UCI Machine Learning Repository ([see here](http://archive.ics.uci.edu/ml/datasets/Diabetes+130-US+hospitals+for+years+1999-2008)).  Our study is an extension of the paper "Impact of HbA1c Measurement on Hospital Readmission Rates: Analysis of 70,000 Clinical Database Patient Records" ([see here](https://www.hindawi.com/journals/bmri/2014/781670/)).
 
 To predict whether a patient has been readmitted or not, we will use binary classifiers.  The first attempt is using a simple Decision Tree with a Gini Index for splitting.  We will then use the Information Gain function for splitting and compare the two results.
+
+### Decision Tree Results
+Our first attempt at this model is using a basic decision tree in which the splitting is determined by the Gini Index.  Below we show the confusion matrix for this case.
+
+|  | Readmitted (actual) | Not Readmitted (actual) |
+|---|------------|----------------|
+| ***Readmitted (predicted)*** | 14.8% | 17.4% |
+| ***Not Readmitted (predicted)*** | 26.1% | 41.7% |
+
+As can be seen from the table above, our decision tree model only predicts the correct result approximately 55% of the time whereas the rest is either a Type I or Type II error.  Clearly, this needs to be improved.  
