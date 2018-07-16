@@ -19,4 +19,4 @@ As can be seen from the table above, our decision tree model only predicts the c
 Below we show an ROC curve for this decision tree at various tree depths.
 ![](https://github.com/vmahadeo/diabetes/blob/master/roc_md.png)
 
-In an ROC plot, the diagonal line (black, dashed line) represents a completely random classifier.  Curves above the line are better than random and curves below are worse than random. The decision tree algorithm is slightly better than random, but there is significant room for improvement.  We also note that we get better results with a pruned tree with a maximum depth between 5 and 10 levels.
+In an ROC plot, the diagonal line (black, dashed line) represents a completely random classifier.  Curves above the line are better than random and curves below are worse than random. The decision tree algorithm is slightly better than random, but there is significant room for improvement.  We also note that we get better results with a pruned tree with a maximum depth between 5 and 10 levels.  The worst results occur when there is no maximum depth enforced.
