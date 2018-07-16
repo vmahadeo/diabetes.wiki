@@ -14,4 +14,6 @@ Our first attempt at this model is using a basic decision tree in which the spli
 | ***Readmitted (predicted)*** | 14.8% | 17.4% |
 | ***Not Readmitted (predicted)*** | 26.1% | 41.7% |
 
-As can be seen from the table above, our decision tree model only predicts the correct result approximately 55% of the time whereas the rest is either a Type I or Type II error.  Clearly, this needs to be improved.  
+As can be seen from the table above, our decision tree model only predicts the correct result approximately 55% of the time whereas the rest is either a Type I or Type II error.  Clearly, this needs to be improved.
+
+Below we show an ROC curve for this decision tree at various tree depths.
