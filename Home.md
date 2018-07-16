@@ -17,7 +17,7 @@ Our first attempt at this model is using a basic decision tree in which the spli
 As can be seen from the table above, our decision tree model only predicts the correct result approximately 55% of the time whereas the rest is either a Type I or Type II error.  Clearly, this needs to be improved.
 
 Below we show an ROC curve for this decision tree at various tree depths.
-![](https://github.com/vmahadeo/diabetes/blob/master/roc_md.png)
+![](https://github.com/vmahadeo/diabetes/blob/master/dt_roc_md.png)
 
 In an ROC plot, the diagonal line (black, dashed line) represents a completely random classifier.  Curves above the line are better than random and curves below are worse than random. The decision tree algorithm is slightly better than random, but there is significant room for improvement.  We also note that we get better results with a pruned tree with a maximum depth between 5 and 10 levels.  The worst results occur when there is no maximum depth enforced.
 
@@ -34,3 +34,6 @@ Here is the confusion matrix for a random forest containing 100 decision trees.
 The first thing we notice is that there is very little difference between a single decision tree model and a random forest model in terms of the confusion matrix.  In other words, a single decision tree is a good approximation for the entire forest.
 
 The ROC plot for the random forest model is shown below:
+![](https://github.com/vmahadeo/diabetes/blob/master/rf_roc_md.png)
+
+Once again, the results are very similar to the single decision tree case.
