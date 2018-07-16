@@ -1,12 +1,12 @@
 Welcome to the diabetes project wiki!
 
-### Introduction and Objectives
+# Introduction and Objectives
 
 The goal of this project is to predict the readmission status of diabetes patients using machine learning algorithms.  Our data comes from the UCI Machine Learning Repository ([see here](http://archive.ics.uci.edu/ml/datasets/Diabetes+130-US+hospitals+for+years+1999-2008)).  Our study is an extension of the paper "Impact of HbA1c Measurement on Hospital Readmission Rates: Analysis of 70,000 Clinical Database Patient Records" ([see here](https://www.hindawi.com/journals/bmri/2014/781670/)).
 
 To predict whether a patient has been readmitted or not, we will use binary classifiers.  The first attempt is using a simple Decision Tree with a Gini Index for splitting.  To assess our classifiers we will use ROC plots and confusion matrices.
 
-### Decision Tree Results
+## Decision Tree Results
 Our first attempt at this model is using a basic decision tree in which the splitting is determined by the Gini Index.  Below we show the confusion matrix for this case.
 
 |  | Readmitted (actual) | Not Readmitted (actual) |
@@ -23,4 +23,12 @@ In an ROC plot, the diagonal line (black, dashed line) represents a completely r
 
 To rectify the problems with the decision tree model, we will attempt a Random Forest Model.
 
-### Random Forest Results
+## Random Forest Results
+Here is the confusion matrix for a random forest containing 100 decision trees.
+
+|  | Readmitted (actual) | Not Readmitted (actual) |
+|---|------------|----------------|
+| ***Readmitted (predicted)*** | 15.8% | 18.4% |
+| ***Not Readmitted (predicted)*** | 25.2% | 40.6% |
+
+The first thing we notice is that there is very little difference between a single decision tree model and a random forest model in terms of the confusion matrix.  In other words, a single decision tree is a good approximation for the entire forest.
