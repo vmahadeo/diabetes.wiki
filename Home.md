@@ -17,3 +17,4 @@ Our first attempt at this model is using a basic decision tree in which the spli
 As can be seen from the table above, our decision tree model only predicts the correct result approximately 55% of the time whereas the rest is either a Type I or Type II error.  Clearly, this needs to be improved.
 
 Below we show an ROC curve for this decision tree at various tree depths.
+![](https://github.com/vmahadeo/diabetes/blob/master/roc_md.png)
