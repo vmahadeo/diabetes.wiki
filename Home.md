@@ -32,3 +32,5 @@ Here is the confusion matrix for a random forest containing 100 decision trees.
 | ***Not Readmitted (predicted)*** | 25.2% | 40.6% |
 
 The first thing we notice is that there is very little difference between a single decision tree model and a random forest model in terms of the confusion matrix.  In other words, a single decision tree is a good approximation for the entire forest.
+
+The ROC plot for the random forest model is shown below:
