@@ -4,7 +4,7 @@ Welcome to the diabetes project wiki!
 
 The goal of this project is to predict the readmission status of diabetes patients using machine learning algorithms.  Our data comes from the UCI Machine Learning Repository ([see here](http://archive.ics.uci.edu/ml/datasets/Diabetes+130-US+hospitals+for+years+1999-2008)).  Our study is an extension of the paper "Impact of HbA1c Measurement on Hospital Readmission Rates: Analysis of 70,000 Clinical Database Patient Records" ([see here](https://www.hindawi.com/journals/bmri/2014/781670/)).
 
-To predict whether a patient has been readmitted or not, we will use binary classifiers.  The first attempt is using a simple Decision Tree with a Gini Index for splitting.  We will then use the Information Gain function for splitting and compare the two results.
+To predict whether a patient has been readmitted or not, we will use binary classifiers.  The first attempt is using a simple Decision Tree with a Gini Index for splitting.  To assess our classifiers we will use ROC plots and confusion matrices.
 
 ### Decision Tree Results
 Our first attempt at this model is using a basic decision tree in which the splitting is determined by the Gini Index.  Below we show the confusion matrix for this case.
@@ -20,3 +20,7 @@ Below we show an ROC curve for this decision tree at various tree depths.
 ![](https://github.com/vmahadeo/diabetes/blob/master/roc_md.png)
 
 In an ROC plot, the diagonal line (black, dashed line) represents a completely random classifier.  Curves above the line are better than random and curves below are worse than random. The decision tree algorithm is slightly better than random, but there is significant room for improvement.  We also note that we get better results with a pruned tree with a maximum depth between 5 and 10 levels.  The worst results occur when there is no maximum depth enforced.
+
+To rectify the problems with the decision tree model, we will attempt a Random Forest Model.
+
+### Random Forest Results
