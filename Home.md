@@ -9,6 +9,7 @@ To predict whether a patient has been readmitted or not, we will use binary clas
 ## Decision Tree Results
 Our first attempt at this model is using a basic decision tree in which the splitting is determined by the Gini Index.  Below we show the confusion matrix for this case.
 
+
 |  | Readmitted (actual) | Not Readmitted (actual) |
 |---|------------|----------------|
 | ***Readmitted (predicted)*** | 14.8% | 17.4% |
@@ -40,3 +41,4 @@ Once again, the results are very similar to the single decision tree case.
 
 ## Improvements
 In order to improve these results we will first look at the Gini importance of all the features.  This will help us decide how to prune our model by eliminating features that are simply adding noise without significantly helping with the classification.
+![](https://github.com/vmahadeo/diabetes/blob/master/pie_import.png)
