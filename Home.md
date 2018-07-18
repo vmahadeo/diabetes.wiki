@@ -39,6 +39,8 @@ The ROC plot for the random forest model is shown below:
 
 Once again, the results are very similar to the single decision tree case.
 
-## Improvements
+## Potential Improvements
 In order to improve these results we will first look at the Gini importance of all the features.  This will help us decide how to prune our model by eliminating features that are simply adding noise without significantly helping with the classification.
 ![](https://github.com/vmahadeo/diabetes/blob/master/pie_import.png)
+
+It is clear from the above pie chart that the three least important features for classification are age, admission source ID, and gender.  In the next sections will try to improve our results by removing these features from our trees.
