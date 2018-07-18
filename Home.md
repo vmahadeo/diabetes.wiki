@@ -37,3 +37,6 @@ The ROC plot for the random forest model is shown below:
 ![](https://github.com/vmahadeo/diabetes/blob/master/rf_roc_md.png)
 
 Once again, the results are very similar to the single decision tree case.
+
+## Improvements
+In order to improve these results we will first look at the Gini importance of all the features.  This will help us decide how to prune our model by eliminating features that are simply adding noise without significantly helping with the classification.
