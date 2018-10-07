@@ -42,6 +42,10 @@ Once again, the results are very similar to the single decision tree case.
 ## Principal component analysis
 Here we show the contribution of the original feature space after constructing a new set of orthogonal features using PCA.
 
+![](https://github.com/vmahadeo/diabetes/blob/master/PCA_FEAT.png)
+
+We can see that race and gender contribute the most to the variation of this dataset.  
+
 ## Potential Improvements
 In order to improve these results we will first look at the Gini importance of all the features.  This will help us decide how to prune our model by eliminating features that are simply adding noise without significantly helping with the classification.
 ![](https://github.com/vmahadeo/diabetes/blob/master/pie_import.png)
