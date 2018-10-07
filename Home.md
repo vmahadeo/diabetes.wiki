@@ -39,6 +39,9 @@ The ROC plot for the random forest model is shown below:
 
 Once again, the results are very similar to the single decision tree case.
 
+## Principal component analysis
+Here we show the contribution of the original feature space after constructing a new set of orthogonal features using PCA.
+
 ## Potential Improvements
 In order to improve these results we will first look at the Gini importance of all the features.  This will help us decide how to prune our model by eliminating features that are simply adding noise without significantly helping with the classification.
 ![](https://github.com/vmahadeo/diabetes/blob/master/pie_import.png)
